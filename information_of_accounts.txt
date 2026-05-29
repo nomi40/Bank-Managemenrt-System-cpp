@@ -1,0 +1,7 @@
+fasil		987		3000
+noman		4567		0
+mustafa		1015		35000
+imran		1010		2000
+sohail		1012		5000
+habib		1013		3000
+shkeel		1016		3000
